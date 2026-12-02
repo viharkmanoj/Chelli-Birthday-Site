@@ -19,7 +19,7 @@
   {
     "name": "Pragna",
     "image": "birthday-people/pragna.jpeg",
-    "message": ""
+    "message": "My quite wish for you is that you get whatever you desire and work for. I know you work your ass off if you want sthg and I want you to be able to get results that you deserve and for you to be happy with them."
   },
   {
     "name": "Shuvetha",
