@@ -37,6 +37,16 @@
     "message": "May you get everything you’ve ever wished for, even the things you’ve never told anyone about. I hope life brings you endless happiness, love and success. And most importantly, may you never lose the little spark that makes you who you are. I hope you always have a reason to smile and know how much you deserve all the good things in life."
   },
   {
+    "name": "Amma",
+    "image": "birthday-people/amma.jpg",
+    "message": "Wishing you endless happiness and beautiful memories!"
+  },
+  {
+    "name": "Mama",
+    "image": "birthday-people/mama.jpg",
+    "message": "Wishing you endless happiness and beautiful memories!"
+  },
+  {
     "name": "ANNAIYA",
     "image": "",
     "message": ""
