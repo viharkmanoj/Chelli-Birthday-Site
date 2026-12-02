@@ -7,6 +7,16 @@
     "message": "Hey bangaram, happy birthday baby. You always put others before u, sacrifice yourself for others happiness even when it's hurting you. I want you to from now on do the best of your abilities put yourself first cuz u deserve it, it includes me too im no exception. Ik we don't spend much time together il try my best to get on discord with you , and I love u , u mean the world to meee byee"
   },
   {
+    "name": "Amma",
+    "image": "birthday-people/amma.jpg",
+    "message": "Wishing you endless happiness and beautiful memories!"
+  },
+  {
+    "name": "Mama",
+    "image": "birthday-people/mama.jpg",
+    "message": "Wishing you endless happiness and beautiful memories!"
+  },
+  {
     "name": "Jayani",
     "image": "birthday-people/jayani.jpeg",
     "message": "My quiet wish for you, Of course just like all others I wish you happiness and health but deep down from the bottom of my heart my quiet wish is that you find your peace and I really hope you receive all the love, happiness, patience and time that you've given others 💕"
@@ -35,16 +45,6 @@
     "name": "Reema",
     "image": "birthday-people/reema.jpeg",
     "message": "May you get everything you’ve ever wished for, even the things you’ve never told anyone about. I hope life brings you endless happiness, love and success. And most importantly, may you never lose the little spark that makes you who you are. I hope you always have a reason to smile and know how much you deserve all the good things in life."
-  },
-  {
-    "name": "Amma",
-    "image": "birthday-people/amma.jpg",
-    "message": "Wishing you endless happiness and beautiful memories!"
-  },
-  {
-    "name": "Mama",
-    "image": "birthday-people/mama.jpg",
-    "message": "Wishing you endless happiness and beautiful memories!"
   },
   {
     "name": "ANNAIYA",
