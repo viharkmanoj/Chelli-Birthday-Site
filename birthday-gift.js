@@ -49,7 +49,7 @@
   {
     "name": "ANNAIYA",
     "image": "",
-    "message": "And that’s it, Chelliammaaaaa! ❤️\nI hope these little surprises made your day as special as you are to me. Every bit of this was made with lots of love, just for YOU.\nBut hey, don’t think we’re done yet! Hehehehe! 😂\nNow come back to our Instagram chat. There’s still more waiting for you there! ❤️\nAnd one last thing… I LOVE YOUUU, CHELLIIII! ❤️🫶\nWith love, ANNAIYA 🪷"
+    "message": "And that’s a wrap, Chelliammaaaaa! ❤️🪷\n\nI hope every little surprise brought a smile to your face and made you feel just how special you are. Every single thing here was put together with so much love, effort and one simple wish to make YOU happy.\n\nBut heyyyy, don’t think we’re done just yet! Hehehehe! 😂\n\nNow come back to our Instagram chat. There’s still a little something waiting for you there! 😉\n\nAnd before you go, remember one thing…\n\nI LOVEEEE YOUUU, CHELLIIII! ❤️🫂\n\nStay happy, keep smiling and never forget how special you are!\n\nWith lots of love,\nANNAIYA 🪷💙'"
   }
 ];
   const unlock = Date.parse('2026-12-04T00:00:00+05:30');
