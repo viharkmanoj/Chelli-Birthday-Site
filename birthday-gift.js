@@ -9,7 +9,7 @@
   {
     "name": "Amma",
     "image": "birthday-people/amma.jpg",
-    "message": "To my ❤️ daughter,\n\nYou are my heartbeat. You have changed my life so meaningful... I would  like to see you grow as a strong woman with good  health and keep achieving all that you dream about. Keep your aims high and I am sure you will turn every block into a successful step....keep going my little one...\n\n(I didnt ask amma directly, I made vichu ask, so dont go to amma asking about this)❤️❤️"
+    "message": "To my ❤️ daughter,\n\nYou are my heartbeat. You have changed my life so meaningful... I would  like to see you grow as a strong woman with good  health and keep achieving all that you dream about. Keep your aims high and I am sure you will turn every block into a successful step....keep going my little one...❤️❤️\n\n(I didnt ask amma directly, I made vichu ask, so dont go to amma asking about this)"
   },
   {
     "name": "Mama",
