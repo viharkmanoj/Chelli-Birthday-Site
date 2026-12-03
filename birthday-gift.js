@@ -9,12 +9,12 @@
   {
     "name": "Amma",
     "image": "birthday-people/amma.jpg",
-    "message": "Wishing you endless happiness and beautiful memories!"
+    "message": "To my ❤️ daughter,\n\nYou are my heartbeat. You have changed my life so meaningful... I would  like to see you grow as a strong woman with good  health and keep achieving all that you dream about. Keep your aims high and I am sure you will turn every block into a successful step....keep going my little one...❤️❤️"
   },
   {
     "name": "Mama",
     "image": "birthday-people/mama.jpg",
-    "message": "Wishing you endless happiness and beautiful memories!"
+    "message": "SORRY chelli, I tried everything I could to get his message but i couldnt😭😭, but his wish for u will be the best one fss....."
   },
   {
     "name": "Jayani",
@@ -49,7 +49,7 @@
   {
     "name": "ANNAIYA",
     "image": "",
-    "message": ""
+    "message": "And that’s it, Chelliammaaaaa! ❤️\nI hope these little surprises made your day as special as you are to me. Every bit of this was made with lots of love, just for YOU.\nBut hey, don’t think we’re done yet! Hehehehe! 😂\nNow come back to our Instagram chat. There’s still more waiting for you there! ❤️\nAnd one last thing… I LOVE YOUUU, CHELLIIII! ❤️🫶\nWith love, ANNAIYA 🪷"
   }
 ];
   const unlock = Date.parse('2026-12-04T00:00:00+05:30');
