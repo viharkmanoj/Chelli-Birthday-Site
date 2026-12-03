@@ -62,7 +62,7 @@
           for(let col=Math.max(0,Math.floor((x-radius/width)*columns));col<Math.min(columns,Math.ceil((x+radius/width)*columns));col++)
             if(Math.hypot(((col+.5)/columns-x)*width,((row+.5)/rows-y)*height)<radius) cells.add(row*columns+col);
       }
-      if(cells.size/(columns*rows)>=.45) reveal();
+      if(cells.size/(columns*rows)>=.40) reveal();
     }
     canvas.addEventListener('pointerdown',event=>{
       if(revealed || !context || event.button>0 || !event.isPrimary)return;
